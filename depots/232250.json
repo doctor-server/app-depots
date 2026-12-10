@@ -2,9 +2,9 @@
     "232250": {
         "manifests": {
             "public": {
-                "gid": "8759203702762690441",
-                "size": "14295448941",
-                "download": "10734584352"
+                "gid": "8579939743362902712",
+                "size": "14295266868",
+                "download": "10734629056"
             },
             "double-physics-test": {
                 "gid": "7293141821359455619",
@@ -12,14 +12,14 @@
                 "download": "9768072080"
             },
             "prerelease": {
-                "gid": "8759203702762690441",
-                "size": "14295448941",
-                "download": "10734584352"
+                "gid": "8579939743362902712",
+                "size": "14295266868",
+                "download": "10734629056"
             },
             "valve_ds": {
-                "gid": "8759203702762690441",
-                "size": "14295448941",
-                "download": "10734584352"
+                "gid": "8579939743362902712",
+                "size": "14295266868",
+                "download": "10734629056"
             }
         }
     },
@@ -29,9 +29,9 @@
         },
         "manifests": {
             "public": {
-                "gid": "2010482033910806872",
+                "gid": "8438721213828179819",
                 "size": "266645277",
-                "download": "99404848"
+                "download": "99405008"
             },
             "double-physics-test": {
                 "gid": "1097700401760448874",
@@ -39,14 +39,14 @@
                 "download": "98988992"
             },
             "prerelease": {
-                "gid": "2010482033910806872",
+                "gid": "8438721213828179819",
                 "size": "266645277",
-                "download": "99404848"
+                "download": "99405008"
             },
             "valve_ds": {
-                "gid": "2010482033910806872",
+                "gid": "8438721213828179819",
                 "size": "266645277",
-                "download": "99404848"
+                "download": "99405008"
             }
         }
     },
@@ -107,9 +107,9 @@
     "overridescddb": "1",
     "branches": {
         "public": {
-            "buildid": "27245827",
-            "timeupdated": "1796776343",
-            "timebuildupdated": "1796775931"
+            "buildid": "27272151",
+            "timeupdated": "1796854580",
+            "timebuildupdated": "1796854104"
         },
         "double-physics-test": {
             "buildid": "20717414",
@@ -118,15 +118,15 @@
             "timebuildupdated": "1762557607"
         },
         "prerelease": {
-            "buildid": "27245827",
-            "timeupdated": "1796776343",
-            "timebuildupdated": "1796775931"
+            "buildid": "27272151",
+            "timeupdated": "1796854572",
+            "timebuildupdated": "1796854104"
         },
         "valve_ds": {
-            "buildid": "27245827",
+            "buildid": "27272151",
             "description": "The version Valve dedicated servers will sync to",
-            "timeupdated": "1796776272",
-            "timebuildupdated": "1796775931"
+            "timeupdated": "1796854542",
+            "timebuildupdated": "1796854104"
         }
     }
 }
